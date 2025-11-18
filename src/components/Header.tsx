@@ -20,7 +20,7 @@ const Header: React.FC<HeaderProps> = ({ lastUpdated, onRefresh, isLoading }) =>
         <div>
           <h1 className="text-2xl md:text-3xl font-bold text-brand-secondary">
             <span role="img" aria-label="Bhutan flag" className="mr-2">🇧🇹</span>
-            Thimphu Job Finder
+            Job Vacancies in Thimphu
           </h1>
           {lastUpdated && (
             <p className="text-xs text-gray-500 mt-1">
