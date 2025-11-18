@@ -1,0 +1,5 @@
+{
+  "name": "Bhutan Job Finder",
+  "description": "An application to find the latest job vacancies in Thimphu, Bhutan, with real-time alerts for new listings. It uses Google Search to provide up-to-date information.",
+  "requestFramePermissions": []
+}
